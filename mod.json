@@ -6,7 +6,7 @@
     "id": "local.frame-assist",
     "name": "Frame Assist",
     "version": "v1.0.0",
-    "developer": "local",
+    "developer": "Savxy",
     "description": "Graba en cámara lenta y pasa frame perfects sin precisión. No guarda récords.",
     "settings": {
         "mode": {
