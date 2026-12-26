@@ -1,0 +1,45 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "local.frame-assist",
+    "name": "Frame Assist",
+    "version": "v1.0.0",
+    "developer": "local",
+    "description": "Graba en cámara lenta y pasa frame perfects sin precisión. No guarda récords.",
+    "settings": {
+        "mode": {
+            "type": "string",
+            "name": "Modo",
+            "default": "Apagado",
+            "one-of": ["Apagado", "Grabar", "Asistido", "Auto"]
+        },
+        "speed": {
+            "type": "float",
+            "name": "Velocidad al grabar",
+            "default": 0.2,
+            "min": 0.05,
+            "max": 1.0
+        },
+        "early-ms": {
+            "type": "int",
+            "name": "Toque adelantado máximo (ms)",
+            "default": 3000,
+            "min": 100,
+            "max": 10000
+        },
+        "rewind-s": {
+            "type": "float",
+            "name": "Retroceso al morir (s)",
+            "default": 1.0,
+            "min": 0.25,
+            "max": 5.0
+        },
+        "reset": {
+            "type": "bool",
+            "name": "Borrar macro al entrar al nivel",
+            "default": false
+        }
+    }
+}
